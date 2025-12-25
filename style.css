@@ -1,0 +1,462 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variables */
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --bg: #020617;
+    --card-bg: #0b1120;
+    --text-light: #e5e7eb;
+    --text-muted: #9ca3af;
+    --border: #1f2937;
+}
+
+/* Body */
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top left, #1e293b, #020617);
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.8rem 5%;
+    background-color: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(148, 163, 184, 0.3);
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: var(--text-light);
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s, transform 0.15s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+    transform: translateY(-1px);
+}
+
+.nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--text-light);
+    font-size: 1.6rem;
+}
+
+/* Hero */
+.hero {
+    padding: 4rem 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.hero-text h1 {
+    font-size: 2.4rem;
+    margin-bottom: 1rem;
+}
+
+.hero-text p {
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.hero-image {
+    flex: 1;
+    min-width: 260px;
+    max-width: 420px;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 1.5rem;
+    border: 1px solid rgba(148,163,184,0.5);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.7);
+    object-fit: cover;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-secondary,
+.btn-secondary-outline {
+    border-radius: 999px;
+    padding: 0.7rem 1.4rem;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: transform 0.15s, box-shadow 0.15s, background-color 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    color: #fff;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.5);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background-color: #111827;
+    color: #f9fafb;
+}
+
+.btn-secondary:hover {
+    background-color: #020617;
+}
+
+.btn-secondary-outline {
+    background-color: transparent;
+    color: var(--text-light);
+    border: 1px solid var(--text-muted);
+}
+
+.btn-secondary-outline:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+/* Section base */
+section {
+    padding: 3rem 5%;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Products */
+.products-section {
+    background: radial-gradient(circle at top, #020617, #020617);
+}
+
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.filter-bar input,
+.filter-bar select {
+    padding: 0.5rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background-color: #020617;
+    color: var(--text-light);
+    min-width: 230px;
+    outline: none;
+}
+
+.filter-bar input::placeholder {
+    color: var(--text-muted);
+}
+
+.filter-bar input:focus,
+.filter-bar select:focus {
+    border-color: var(--primary);
+}
+
+/* Product grid */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 1.5rem;
+}
+
+.product-card {
+    background-color: var(--card-bg);
+    border-radius: 1rem;
+    padding: 1.1rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 45px rgba(0,0,0,0.9);
+}
+
+/* Product image */
+.product-image {
+    position: relative;
+    margin-bottom: 0.8rem;
+    border-radius: 0.9rem;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+/* Badges */
+.badge {
+    position: absolute;
+    top: 0.6rem;
+    left: 0.6rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    background-color: #f97316;
+    color: #111827;
+}
+
+.badge-hardware {
+    background-color: #22c55e;
+}
+
+.badge-game {
+    background-color: #e11d48;
+}
+
+.badge-software {
+    background-color: #0ea5e9;
+}
+
+.product-title {
+    font-size: 1.05rem;
+    margin-bottom: 0.3rem;
+}
+
+.product-specs {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 0.8rem;
+}
+
+.product-price {
+    font-weight: 700;
+    margin-bottom: 0.8rem;
+}
+
+/* Services */
+.services-section {
+    background-color: #020617;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.service-card {
+    background-color: #0b1120;
+    padding: 1.3rem;
+    border-radius: 1rem;
+    border: 1px solid var(--border);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+}
+
+.service-card h3 {
+    margin-bottom: 0.6rem;
+}
+
+/* Manufacturing */
+.manufacturing-section {
+    background-color: #020617;
+}
+
+.manufacturing-wrapper {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.1fr);
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.manufacturing-text p {
+    margin-bottom: 0.8rem;
+    color: var(--text-muted);
+}
+
+.manufacturing-text ul {
+    list-style: disc;
+    padding-left: 1.2rem;
+}
+
+.manufacturing-text li {
+    margin-bottom: 0.4rem;
+}
+
+/* Build PC form */
+.build-pc-form {
+    background-color: #0b1120;
+    padding: 1.4rem;
+    border-radius: 1rem;
+    border: 1px solid var(--border);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+}
+
+.build-pc-form h3 {
+    margin-bottom: 0.8rem;
+}
+
+.form-group {
+    margin-bottom: 0.9rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 0.6rem 0.8rem;
+    border-radius: 0.7rem;
+    border: 1px solid var(--border);
+    background-color: #020617;
+    color: var(--text-light);
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: var(--primary);
+}
+
+/* Contact */
+.contact-section {
+    background-color: #020617;
+}
+
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1.1fr);
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.contact-form,
+.contact-info {
+    background-color: #0b1120;
+    padding: 1.4rem;
+    border-radius: 1rem;
+    border: 1px solid var(--border);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+}
+
+.contact-info p {
+    margin-bottom: 0.5rem;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 1rem 5%;
+    font-size: 0.85rem;
+    background-color: #020617;
+    border-top: 1px solid rgba(148,163,184,0.3);
+    color: var(--text-muted);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-links {
+        position: absolute;
+        top: 56px;
+        right: 0;
+        flex-direction: column;
+        background-color: rgba(15,23,42,0.97);
+        width: 220px;
+        padding: 1rem;
+        gap: 1rem;
+        transform: translateX(100%);
+        transition: transform 0.2s ease-out;
+    }
+
+    .nav-links.show {
+        transform: translateX(0);
+    }
+
+    .nav-toggle {
+        display: block;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text {
+        max-width: 100%;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .manufacturing-wrapper,
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+}

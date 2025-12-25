@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rijvan Tech Zone - Laptops | PCs | Games | Hardware | Software</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">Rijvan<span>TechZone</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#manufacturing">PC Manufacturing</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#cart" class="btn-primary">Cart (0)</a></li>
+            </ul>
+        </nav>
+        <button class="nav-toggle" id="navToggle">☰</button>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>One Stop Shop for Laptops, Gaming PCs & Software</h1>
+            <p>
+                We build custom PCs, sell laptops, gaming hardware, original software,
+                and the latest PC games — all under one roof.
+            </p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn-primary">Browse Products</a>
+                <a href="#manufacturing" class="btn-secondary-outline">Build My PC</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="images/gamingpc.jpg" alt="Gaming PC setup">
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="products-section">
+        <h2>Our Products</h2>
+
+        <!-- Products Filter -->
+        <div class="filter-bar">
+            <input type="text" id="searchInput" placeholder="Search product (name/specs)...">
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="laptop">Laptops</option>
+                <option value="hardware">PC Hardware</option>
+                <option value="game">PC Games</option>
+                <option value="software">Software</option>
+            </select>
+        </div>
+
+        <div class="product-grid">
+
+            <!-- Laptop 1 -->
+            <div class="product-card" data-category="laptop">
+                <div class="product-image">
+                    <img src="images/laptop4.jpg" alt="Business Laptop">
+                    <span class="badge">Laptop</span>
+                </div>
+                <h3 class="product-title">Business Laptop Pro 14"</h3>
+                <p class="product-specs">Intel i5 • 16GB RAM • 512GB SSD • Windows 11 Pro</p>
+                <p class="product-price">₹62,000</p>
+                <button class="btn-secondary add-to-cart">Add to Cart</button>
+            </div>
+
+            <!-- Laptop 2 -->
+            <div class="product-card" data-category="laptop">
+                <div class="product-image">
+                    <img src="images/laptop3.jpg" alt="Gaming Laptop">
+                    <span class="badge">Laptop</span>
+                </div>
+                <h3 class="product-title">Gaming Laptop RTX 3060</h3>
+                <p class="product-specs">Ryzen 7 • 16GB RAM • 1TB SSD • RTX 3060 • 144Hz</p>
+                <p class="product-price">₹98,000</p>
+                <button class="btn-secondary add-to-cart">Add to Cart</button>
+            </div>
+
+            <!-- Hardware 1 -->
+            <div class="product-card" data-category="hardware">
+                <div class="product-image">
+                    <img src="images/nvidia.jpg" alt="Graphics Card">
+                    <span class="badge badge-hardware">Hardware</span>
+                </div>
+                <h3 class="product-title">NVIDIA RTX 4070 12GB</h3>
+                <p class="product-specs">GDDR6 • Ray Tracing • 3 Years Warranty</p>
+                <p class="product-price">₹62,000</p>
+                <button class="btn-secondary add-to-cart">Add to Cart</button>
+            </div>
+
+            <!-- Hardware 2 -->
+            <div class="product-card" data-category="hardware">
+                <div class="product-image">
+                    <img src="images/keybord.jpg" alt="Mechanical Keyboard">
+                    <span class="badge badge-hardware">Hardware</span>
+                </div>
+                <h3 class="product-title">RGB Mechanical Keyboard</h3>
+                <p class="product-specs">Blue Switches • Full RGB • USB-C</p>
+                <p class="product-price">₹3,200</p>
+                <button class="btn-secondary add-to-cart">Add to Cart</button>
+            </div>
+
+            <!-- Game 1 -->
+            <div class="product-card" data-category="game">
+                <div class="product-image">
+                    <img src="images/cyber.jpg" alt="PC Game">
+                    <span class="badge badge-game">Game</span>
+                </div>
+                <h3 class="product-title">Cyber City 2079 (PC)</h3>
+                <p class="product-specs">Action RPG • Digital Download • 1 PC</p>
+                <p class="product-price">₹2,999</p>
+                <button class="btn-secondary add-to-cart">Add to Cart</button>
+            </div>
+
+            <!-- Software 1 -->
+            <div class="product-card" data-category="software">
+                <div class="product-image">
+                    <img src="images/antivirus,jpg" alt="Antivirus Software">
+                    <span class="badge badge-software">Software</span>
+                </div>
+                <h3 class="product-title">SecureShield Antivirus 1 Year</h3>
+                <p class="product-specs">3 Devices • Online Protection • License Key</p>
+                <p class="product-price">₹899</p>
+                <button class="btn-secondary add-to-cart">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services-section">
+        <h2>Services We Provide</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Custom PC Building</h3>
+                <p>We design and assemble gaming, office, and workstation PCs as per your budget and requirements.</p>
+            </div>
+            <div class="service-card">
+                <h3>Laptop & PC Repair</h3>
+                <p>OS installation, upgrades, cleaning, part replacement, and performance tuning.</p>
+            </div>
+            <div class="service-card">
+                <h3>Software Installation</h3>
+                <p>Genuine OS, Office suites, antivirus, developer tools, and more with proper activation.</p>
+            </div>
+            <div class="service-card">
+                <h3>Gaming Setup</h3>
+                <p>Monitors, chairs, keyboards, mice, headsets and RGB setups for full gaming experience.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Manufacturing / Build Your PC -->
+    <section id="manufacturing" class="manufacturing-section">
+        <h2>PC Manufacturing & Custom Builds</h2>
+        <div class="manufacturing-wrapper">
+            <div class="manufacturing-text">
+                <p>
+                    At <strong>Rijvan Tech Zone</strong>, we manufacture and assemble custom desktop PCs in-house.
+                    Choose your processor, graphics card, RAM, storage, cabinet and power supply — we build and test it for you.
+                </p>
+                <ul>
+                    <li>Custom Gaming PCs</li>
+                    <li>Office & Business PCs</li>
+                    <li>Editing & Workstation PCs</li>
+                    <li>Bulk PC orders for offices & labs</li>
+                </ul>
+            </div>
+            <form id="buildPcForm" class="build-pc-form">
+                <h3>Build My PC (Enquiry)</h3>
+                <div class="form-group">
+                    <label for="buildName">Name*</label>
+                    <input type="text" id="buildName" required>
+                </div>
+                <div class="form-group">
+                    <label for="buildBudget">Approx Budget (₹)*</label>
+                    <input type="number" id="buildBudget" required>
+                </div>
+                <div class="form-group">
+                    <label for="buildUse">Main Use*</label>
+                    <select id="buildUse" required>
+                        <option value="">Select</option>
+                        <option value="gaming">Gaming</option>
+                        <option value="office">Office / Study</option>
+                        <option value="editing">Video Editing / Content</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="buildNotes">Notes / Extra Requirements</label>
+                    <textarea id="buildNotes" rows="3" placeholder="Example: Need RTX card, 144Hz monitor..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Send Build Request</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-section">
+        <h2>Contact & Store Details</h2>
+        <div class="contact-wrapper">
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Full Name*</label>
+                    <input type="text" id="name" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email*</label>
+                    <input type="email" id="email" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Mobile</label>
+                    <input type="tel" id="phone" />
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message*</label>
+                    <textarea id="message" rows="4" required></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+
+            <div class="contact-info">
+                <h3>Rijvan Tech Zone</h3>
+                <p><strong>Address:</strong> Near Main Market, ujjain City, India</p>
+                <p><strong>Phone:</strong> +91-78696 76567</p>
+                <p><strong>Email:</strong> support@rijvantechzone.com</p>
+                <p><strong>Timing:</strong> 10:00 AM – 8:00 PM (Mon–Sat)</p>
+                <p><strong>Services:</strong> Laptops, PCs, Games, Hardware, Software & Custom Build PCs</p>
+            </div> 
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© <span id="year"></span> Rijvan Tech Zone. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
